@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Vijju ❤️</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #ffd6e8;
+  --lavender: #e8ddff;
+  --blue: #dff1ff;
+  --purple: #c8b6ff;
+  --glass: rgba(255,255,255,0.35);
+  --blur: blur(20px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, var(--pink), var(--lavender), var(--blue));
+  min-height: 100vh;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Floating Background Elements */
+.circle {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.6;
+  animation: float 12s infinite ease-in-out;
+}
+
+.circle.one {
+  width: 300px;
+  height: 300px;
+  background: #ffb3d9;
+  top: -100px;
+  left: -100px;
+}
+
+.circle.two {
+  width: 350px;
+  height: 350px;
+  background: #cdb4ff;
+  bottom: -120px;
+  right: -100px;
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-40px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Sections */
+section {
+  padding: 80px 8%;
+  position: relative;
+}
+
+.glass {
+  background: var(--glass);
+  backdrop-filter: var(--blur);
+  border-radius: 24px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content {
+  padding: 60px;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  color: #5a189a;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+.date {
+  margin-top: 15px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.cta {
+  margin-top: 35px;
+  padding: 16px 40px;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffafcc, #cdb4ff);
+  color: white;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.cta:hover {
+  transform: translateY(-5px);
+}
+
+/* 3D Podium */
+.podium {
+  margin: 60px auto 0;
+  width: 260px;
+  height: 160px;
+  background: linear-gradient(135deg, #ffffffaa, #ffffff55);
+  border-radius: 20px;
+  box-shadow: 0 25px 40px rgba(0,0,0,0.15);
+}
+
+/* LOVE MESSAGE */
+.message {
+  text-align: center;
+}
+
+.message h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.3rem;
+  margin-bottom: 20px;
+}
+
+.message p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.photo {
+  height: 220px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ffe5ec, #e0c3fc);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.photo::after {
+  content: "Your Memory ❤️";
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* REASONS */
+.reasons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.reason-card {
+  padding: 30px;
+  text-align: center;
+}
+
+.reason-card h3 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+/* SURPRISE */
+.surprise {
+  text-align: center;
+}
+
+.surprise button {
+  margin-top: 20px;
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: #ffafcc;
+  color: white;
+}
+
+.hidden-message {
+  margin-top: 30px;
+  display: none;
+  font-size: 1.2rem;
+}
+
+/* FINAL NOTE */
+.final {
+  text-align: center;
+}
+
+.heart {
+  font-size: 3rem;
+  animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+  section {
+    padding: 60px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="circle one"></div>
+<div class="circle two"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content glass">
+    <h1>Happy Birthday Vijju ❤️✨</h1>
+    <p>A special day for the most beautiful soul in my life</p>
+    <div class="date">22 February</div>
+    <button class="cta" onclick="document.getElementById('love').scrollIntoView()">Let’s Celebrate 💖</button>
+    <div class="podium"></div>
+  </div>
+</section>
+
+<!-- LOVE MESSAGE -->
+<section id="love">
+  <div class="glass message">
+    <h2>To My Heart 🤍</h2>
+    <p>
+      Every moment with you feels like a beautiful dream I never want to wake up from.
+      Your smile lights up my darkest days, and your presence makes my world complete.
+      On your special day, I just want you to know — you are deeply loved, endlessly cherished,
+      and forever my happiness.
+    </p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <h2 style="text-align:center;font-family:Playfair Display;margin-bottom:40px;">Our Memories ✨</h2>
+  <div class="gallery">
+    <div class="photo"></div>
+    <div class="photo"></div>
+    <div class="photo"></div>
+    <div class="photo"></div>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section>
+  <h2 style="text-align:center;font-family:Playfair Display;margin-bottom:40px;">Why I Love You 💗</h2>
+  <div class="reasons">
+    <div class="glass reason-card">
+      <h3>Your Smile</h3>
+      <p>It makes my whole world brighter.</p>
+    </div>
+    <div class="glass reason-card">
+      <h3>Your Heart</h3>
+      <p>So pure, kind, and full of love.</p>
+    </div>
+    <div class="glass reason-card">
+      <h3>Your Presence</h3>
+      <p>Feels like home to me.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SURPRISE -->
+<section class="surprise glass">
+  <h2 style="font-family:Playfair Display;">A Little Surprise 🎁</h2>
+  <button onclick="reveal()">Tap to Reveal 💌</button>
+  <div class="hidden-message" id="hidden">
+    You are my today, my tomorrow, and all my forever ❤️
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="glass">
+    <div class="heart">❤️</div>
+    <h2 style="font-family:Playfair Display;margin-top:20px;">Forever Yours</h2>
+    <p>Happy Birthday, my love. I promise to always choose you.</p>
+  </div>
+</section>
+
+<script>
+function reveal() {
+  document.getElementById("hidden").style.display = "block";
+}
+</script>
+
+</body>
+</html>
